@@ -13,7 +13,7 @@
 
 Professional, small React + Redux sample application intended for portfolio use and easy deployment. This repository contains a minimal ToDo application demonstrating state management with Redux Toolkit and UI with Material UI.
 
-**Live demo:** (Add your deployment link here)
+**Live demo:** (https://dashing-phoenix-99c8bb.netlify.app/)
 
 ## Table of Contents
 
@@ -148,8 +148,8 @@ Badge note: the License badge above will update after a license file or reposito
 For questions or collaboration, add your contact details here:
 
 - Name: Your Name
-- Email: your.email@example.com
-- GitHub: https://github.com/your-username
+- Email: syda90215@gmail.com
+- GitHub: https://github.com/AhmedHamdy678
 
 ---
 
