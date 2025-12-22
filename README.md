@@ -4,7 +4,7 @@
   Keep code blocks and commands in English per request
 -->
 
-# Layout
+# TodoList app with react
 
 ![Version](https://img.shields.io/badge/version-0.1.0-blue.svg)
 ![React](https://img.shields.io/badge/react-19.2.0-61DAFB?logo=react&logoColor=white)
