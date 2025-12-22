@@ -1,70 +1,160 @@
-# Getting Started with Create React App
+<!--
+  Production-ready README for the `layout` React project.
+  Language: English
+  Keep code blocks and commands in English per request
+-->
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+# Layout
 
-## Available Scripts
+![Version](https://img.shields.io/badge/version-0.1.0-blue.svg)
+![React](https://img.shields.io/badge/react-19.2.0-61DAFB?logo=react&logoColor=white)
+![License](https://img.shields.io/badge/license-Unspecified-lightgrey)
+![Build Status](https://img.shields.io/badge/build-pending-lightgrey)
 
-In the project directory, you can run:
+Professional, small React + Redux sample application intended for portfolio use and easy deployment. This repository contains a minimal ToDo application demonstrating state management with Redux Toolkit and UI with Material UI.
 
-### `npm start`
+**Live demo:** (Add your deployment link here)
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## Table of Contents
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+- Overview
+- Features
+- Tech Stack
+- Quick Start
+- Usage
+- Project Structure
+- Deployment
+- Contributing
+- License
+- Contact
 
-### `npm test`
+## Overview
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+`layout` is a Create React App based front-end project that demonstrates a lightweight Todo application using modern React (v19), `@reduxjs/toolkit` for state, and Material UI for components. It is structured to be easy to extend and productionize for portfolio presentations.
 
-### `npm run build`
+## Features
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+- Add, remove and toggle todo items
+- State management with Redux Toolkit slices
+- Material UI components and theming
+- Unit-test scaffold using React Testing Library
+- Build-ready for production using `react-scripts build`
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## Tech Stack
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+- React 19
+- Redux Toolkit
+- React Redux
+- Material UI (@mui)
+- Create React App (`react-scripts`)
+- Testing: React Testing Library
 
-### `npm run eject`
+## Quick Start
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+Prerequisites:
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+- Node.js (>=16) and npm
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+Install and run locally:
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+```bash
+npm install
+npm start
+```
 
-## Learn More
+Build for production:
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+```bash
+npm run build
+```
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+Run tests:
 
-### Code Splitting
+```bash
+npm test
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+Notes:
 
-### Analyzing the Bundle Size
+- Development server runs at http://localhost:3000 by default.
+- `npm run build` outputs static files into the `build/` folder ready for deployment.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+## Usage
 
-### Making a Progressive Web App
+- Open the app in a browser and use the UI to add, edit, and remove todos.
+- Extend the `features/todoSlice.js` to add persistence (localStorage) or async operations.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+Programmatic examples (developer):
 
-### Advanced Configuration
+```js
+// dispatch an action to add a todo
+dispatch(addTodo({ id: uuid(), title: "New item" }));
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+## Project Structure
 
-### Deployment
+Top-level layout (important files/folders):
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+- `public/` — Static assets and base `index.html`
+- `build/` — Auto-generated production build output
+- `src/` — Application source code
+  - `src/index.js` — App entry
+  - `src/App.js` — Root component
+  - `src/app/Store.js` — Redux store configuration
+  - `src/features/todoSlice.js` — Redux Toolkit slice for todos
+  - `src/Components/ToDo.js` — Todo item component
+  - `src/Components/ToDoList.js` — Todo list
+  - `src/Components/SnakBar.js` — Notification helper
 
-### `npm run build` fails to minify
+Example file links:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+- [layout/src/App.js](layout/src/App.js)
+- [layout/src/app/Store.js](layout/src/app/Store.js)
+- [layout/src/features/todoSlice.js](layout/src/features/todoSlice.js)
+
+## Deployment
+
+Recommended simple deployment options:
+
+- Netlify: Connect your GitHub repo, set build command `npm run build` and publish directory `build`.
+- Vercel: Import via Git, use framework preset for `Create React App`.
+- GitHub Pages: Use `gh-pages` package or GitHub Actions to publish the `build/` folder.
+
+Basic steps for a manual static deployment:
+
+```bash
+npm run build
+# then upload the contents of build/ to your static host
+```
+
+## Contributing
+
+Contributions are welcome. For changes:
+
+1. Fork the repository.
+2. Create a feature branch: `git checkout -b feat/my-change`.
+3. Commit your changes and open a Pull Request.
+
+Keep changes focused and add tests for new logic when possible.
+
+## License
+
+No license is specified in `package.json`. Add a `LICENSE` file to choose a license for this project. Example: MIT.
+
+Badge note: the License badge above will update after a license file or repository metadata is present.
+
+## Contact
+
+For questions or collaboration, add your contact details here:
+
+- Name: Your Name
+- Email: your.email@example.com
+- GitHub: https://github.com/your-username
+
+---
+
+If you'd like, I can also:
+
+- add an example `LICENSE` file (MIT),
+- add a GitHub Actions workflow for CI and publishing,
+- or create a small `docs/` folder with screenshots and usage examples.
